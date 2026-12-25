@@ -2,11 +2,11 @@
 
 December 2026
 
-Every Python concept from Days 1–6 of the FDE course, each with a
+Every Python concept from Course 1 (Python) of the FDE course, each with a
 one-line description and an example, compared with C#/TypeScript where
 that helps.
 
-## Day 1 – Values, types and formatting
+## Lesson 1 – Values, types and formatting
 
 **Running Python**: run a file with python file.py, or type python for
 an interactive prompt (REPL). No Main, no compile step: the file runs
@@ -151,7 +151,7 @@ isinstance(42, int) \# True
 
 amount = int(input("Amount: "))
 
-## Day 2 – Conditions and loops
+## Lesson 2 – Conditions and loops
 
 **if / elif / else**: no parentheses, a colon at the end, and an
 indented block. It’s elif, not else if; the first true branch wins.
@@ -284,7 +284,7 @@ print(borrower, amount)
 
 sum(amounts); max(amounts); min(amounts); len(amounts)
 
-## Day 3 – Collections
+## Lesson 3 – Collections
 
 **list**: an ordered, changeable collection, like List\<T\>. Indexing
 and slicing work as on strings.
@@ -412,7 +412,7 @@ data = json.loads(text)
 | Lookup by key, JSON-like records         | dict  |
 | Uniqueness, fast membership              | set   |
 
-## Day 4 – Functions, classes and dataclasses
+## Lesson 4 – Functions, classes and dataclasses
 
 **def**: defines a function; with no return, it returns None. Define it
 before calling it.
@@ -565,7 +565,7 @@ value: float
 item\["amount"\] \# dict  
 loan.amount \# object
 
-## Day 5 – Exceptions, files, modules and comprehensions
+## Lesson 5 – Exceptions, files, modules and comprehensions
 
 **try / except**: catch errors, like try/catch. Catch specific
 exceptions; never a bare except:.
@@ -753,7 +753,7 @@ sorted(loans, key=lambda l: l\["amount"\], reverse=True)
 **When not to use a comprehension**: if it doesn't fit on one line or
 needs several conditions, write a normal loop.
 
-## Day 6 – Type hints, Pydantic, HTTP and async
+## Lesson 6 – Type hints, Pydantic, HTTP and async
 
 **Type hints**: TypeScript-style annotations; editors and mypy check
 them, but Python itself doesn't enforce them.

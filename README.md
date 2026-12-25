@@ -1,6 +1,6 @@
 # AI Engineering Crash Course: Become a Forward Deployed Engineer
 
-Companion repo for the **Easy Learn Crash Courses** video series: 57 days, 8 courses, one capstone.
+Companion repo for the **Easy Learn Crash Courses** video series: 8 courses and one capstone.
 Every lesson has notes, the code from the slides and practice exercises, all in a bank
 loan-operations setting.
 
@@ -8,16 +8,16 @@ loan-operations setting.
 
 ## Courses
 
-| # | Course | Days |
-| --- | --- | --- |
-| 1 | [Python](course-01-python/README.md) | 1–8 |
-| 2 | [LLMs and the Claude API](course-02-llms-and-claude-api/README.md) | 9–15 |
-| 3 | [Tools and MCP](course-03-tools-and-mcp/README.md) | 16–22 |
-| 4 | [RAG and Enterprise Data](course-04-rag-and-enterprise-data/README.md) | 23–29 |
-| 5 | [Agents](course-05-agents/README.md) | 30–36 |
-| 6 | [Evals and Security](course-06-evals-and-security/README.md) | 37–43 |
-| 7 | [Deploying for Customers](course-07-deploying-for-customers/README.md) | 44–50 |
-| 8 | [Customer Skills and Interviews](course-08-customer-skills-and-interviews/README.md) | 51–57 |
+| # | Course |
+| --- | --- |
+| 1 | [Python](course-01-python/README.md) |
+| 2 | [LLMs and the Claude API](course-02-llms-and-claude-api/README.md) |
+| 3 | [Tools and MCP](course-03-tools-and-mcp/README.md) |
+| 4 | [RAG and Enterprise Data](course-04-rag-and-enterprise-data/README.md) |
+| 5 | [Agents](course-05-agents/README.md) |
+| 6 | [Evals and Security](course-06-evals-and-security/README.md) |
+| 7 | [Deploying for Customers](course-07-deploying-for-customers/README.md) |
+| 8 | [Customer Skills and Interviews](course-08-customer-skills-and-interviews/README.md) |
 
 Plus the **[Loan Ops Copilot capstone](capstone/loan-ops-copilot/README.md)**, built one milestone per course.
 
@@ -29,12 +29,12 @@ Plus the **[Loan Ops Copilot capstone](capstone/loan-ops-copilot/README.md)**, b
 | `examples.py` | The code shown on the slides |
 | `exercises.md` | Practice exercises with expected output |
 
-Test days have the quiz with hidden answers. Build days link to a capstone milestone.
+Test folders have the quiz with hidden answers. Build folders link to a capstone milestone.
 
 ## Also here
 
-- [`docs/python-reference.md`](docs/python-reference.md): every Python concept from Days 1–6 with examples
-- [`docs/claude-api-reference.md`](docs/claude-api-reference.md): LLM and Claude API concepts from Days 9–13
+- [`docs/python-reference.md`](docs/python-reference.md): every Python concept from Course 1 with examples
+- [`docs/claude-api-reference.md`](docs/claude-api-reference.md): LLM and Claude API concepts from Course 2
 - [`data/`](data/): sample loans, a credit memo, a lending policy and triage test cases used by the exercises
 
 ## Setup

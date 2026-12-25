@@ -1,4 +1,4 @@
-"""Loan Ops Copilot backend: the Day 8 FastAPI loan service.
+"""Loan Ops Copilot backend: the FastAPI loan service from the Python course build.
 
 Later courses add Claude (Course 2), the MCP server (Course 3), policy Q&A (Course 4),
 the exception review agent (Course 5), evals (Course 6) and deployment (Course 7).

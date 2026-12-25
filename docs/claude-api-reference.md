@@ -2,11 +2,11 @@
 
 December 2026
 
-Every LLM concept from Days 9–13 of the FDE course, each with a one-line
+Every LLM concept from Course 2 (LLMs and the Claude API) of the FDE course, each with a one-line
 description and an example. API details reflect Anthropic’s docs as of
 this date; check them before quoting a customer.
 
-## Day 9 – How LLMs work
+## Lesson 1 – How LLMs work
 
 **Next-token prediction**: an LLM predicts the most likely next piece of
 text, adds it, and repeats until it stops.
@@ -106,7 +106,7 @@ every answer in your documents, verify citations, use your systems for
 numbers, keep people in the loop on decisions, and measure the error
 rate."
 
-## Day 10 – The Claude API
+## Lesson 2 – The Claude API
 
 **Setup**: install the SDK in a venv, and keep the API key in .env
 (listed in .gitignore), never in code.
@@ -236,7 +236,7 @@ streaming vs 4.3 s for the full answer.
 | 429 RateLimitError                                            | Too many requests; wait and retry          |
 | AttributeError: 'ThinkingBlock' ... 'text'                    | Code assumed content\[0\] was text         |
 
-## Day 11 – Prompt engineering
+## Lesson 3 – Prompt engineering
 
 **The colleague test**: if a smart colleague with minimal context would
 be confused by the prompt, Claude will be too.
@@ -373,7 +373,7 @@ pass.")
 | Word count, required fields, numbers matching the source | Code         |
 | Clarity, tone, whether anything is misleading            | LLM reviewer |
 
-## Days 12–13 – Structured output and production essentials
+## Lessons 4–5 – Structured output and production essentials
 
 **Why structured output**: “reply in JSON” breaks in production (extra
 text, code fences, missing or misnamed fields, numbers as strings).
