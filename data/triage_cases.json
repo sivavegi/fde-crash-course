@@ -1,0 +1,10 @@
+[
+  {"message": "Hi, my autopay didn't go through this month. Can I pay by phone instead?", "expected": "payment_issue | normal"},
+  {"message": "I lost my job last week and can't make next month's payment. What are my options?", "expected": "hardship_request | high"},
+  {"message": "Attached are our Q3 financial statements as requested.", "expected": "document_submission | normal"},
+  {"message": "Does the leverage covenant use EBITDA before or after one-time costs?", "expected": "covenant_question | normal"},
+  {"message": "What are your branch hours on Saturday?", "expected": "general_inquiry | normal"},
+  {"message": "My payment posted a day late because of the holiday. Will there be a late fee?", "expected": "payment_issue | normal"},
+  {"message": "Our leverage will be above 3.5x this quarter. We need to talk before the covenant test on Friday.", "expected": "covenant_question | high"},
+  {"message": "Our warehouse flooded and operations are stopped. We need to defer the next two payments.", "expected": "hardship_request | high"}
+]

@@ -1,0 +1,16 @@
+COMMERCIAL LENDING POLICY (SAMPLE, FOR TRAINING ONLY)
+
+Section 4.1 Covenant monitoring
+Financial covenants are tested quarterly. Any breach must be reported to the credit committee within 10 business days.
+
+Section 4.2 DSCR breach
+If DSCR falls below the required minimum, the relationship manager must obtain an updated cash-flow projection within 30 days and propose a remediation plan.
+
+Section 4.3 Liquidity breach
+If liquidity falls below the required minimum, the loan is placed on the watch list and reviewed monthly until cured.
+
+Section 5.1 Payment deferrals
+A payment deferral of up to 90 days may be granted once per loan, with credit committee approval, if the borrower provides an updated cash-flow projection.
+
+Section 6.2 Collateral appraisal
+Collateral for loans on the watch list must have been appraised within the last 24 months. Otherwise a new appraisal is required.

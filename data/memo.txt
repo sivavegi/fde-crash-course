@@ -1,0 +1,12 @@
+CREDIT MEMO: LN-002 (Blue Harbor Logistics LLC)
+Prepared by: Portfolio Monitoring, Q3 review
+Facility: $1,200,000 term loan, 5-year, floating rate. Current status: Delinquent (one payment 45 days past due).
+
+Financial covenants (tested quarterly):
+- Debt service coverage ratio (DSCR): required minimum 1.25x. Actual this quarter: 1.08x.
+- Maximum leverage (total debt / EBITDA): required 3.50x or lower. Actual this quarter: 3.20x.
+- Minimum liquidity: required $150,000. Actual this quarter: $95,000.
+
+Notes: Management says a large customer paid late in August and expects collections to recover in Q4.
+The borrower has asked for a 90-day payment deferral. No updated cash-flow projection has been provided.
+Collateral (fleet vehicles) was last appraised 26 months ago.

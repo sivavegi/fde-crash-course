@@ -1,0 +1,6 @@
+id,borrower,amount,status
+LN-001,Acme Corp,"$250,000",Active
+LN-002,Blue Harbor,1200000,Delinquent
+LN-003,Cedar Point,N/A,Active
+LN-004,Acme Corp,"$3,400,000",Default
+LN-005,Delta Foods,,Active
